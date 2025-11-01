@@ -1,0 +1,88 @@
+{{define "footer"}}
+<!-- Footer (replace your current footer markup with this) -->
+<footer class="bg-brand-light-cream text-brand-dark-brown border-t">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="text-lg font-heading text-brand-brown font-semibold">
+          Sweet Bakes Chicago
+        </h4>
+        <nav class="mt-4 space-y-2">
+          <a
+            href="/about.html"
+            class="block text-brand-teal hover:text-brand-terracotta"
+            >About Us</a
+          >
+          <a
+            href="/contact.html"
+            class="block text-brand-teal hover:text-brand-terracotta"
+            >Contact</a
+          >
+          <a
+            href="https://www.facebook.com/sweetbakeschicago"
+            target="_blank"
+            rel="noopener"
+            class="block text-brand-teal hover:text-brand-terracotta"
+            >Facebook</a
+          >
+          <a href="https://www.instagram.com/sweetbakeschicago/"
+            class="block text-brand-teal hover:text-brand-terracotta"
+            rel="noopener"
+            target="_blank">Instagram
+          </a>
+        </nav>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-heading text-brand-brown font-semibold">
+          WHAT OUR CUSTOMERS HAVE TO SAY
+        </h4>
+        <div class="mt-4 bg-white border rounded-lg p-4 shadow-sm">
+          <blockquote class="text-sm italic">
+            "Sara's cakes are beautiful and delicious. She is reliable and kind.
+            My husband and I saved our top layer to eat on our anniversary, but
+            he has had to persuade me more than once to not eat it early."
+          </blockquote>
+          <p class="mt-3 text-xs text-brand-grey-green">— Jane Morris</p>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-heading text-brand-brown font-semibold">
+          Get in touch
+        </h4>
+        <address class="not-italic mt-4 text-sm space-y-2">
+          <div>Chicago IL</div>
+          <div>
+            Phone:
+            <a
+              href="tel:+7738700026"
+              class="text-brand-terracotta hover:underline"
+              >+1 (773) 870-0026</a
+            >
+          </div>
+          <div>
+            Email:
+            <a
+              href="mailto:hello@sweetbakeschicago.com"
+              class="text-brand-terracotta hover:underline"
+              >sweetbakeschicago@gmail.com</a
+            >
+          </div>
+        </address>
+        <div class="mt-6">
+          <a
+            href="/contact.html"
+            class="inline-block bg-brand-teal text-white px-4 py-2 rounded hover:bg-brand-grey-green"
+            >Contact Us</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 text-xs text-brand-grey-green text-center">
+      © <span id="year"></span> Sweet Bakes Chicago. All rights reserved.
+    </div>
+  </div>
+</footer>
+{{end}}

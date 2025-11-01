@@ -1,0 +1,12 @@
+{{define "layout"}}
+<!doctype html>
+<html lang="en">
+{{template "head" .}}
+<body class="antialiased text-gray-800 bg-white">
+    {{template "nav" .}}
+    {{.Content}}
+    {{template "footer" .}} 
+    {{template "global_script" .}}
+</body>
+</html> 
+{{end}}

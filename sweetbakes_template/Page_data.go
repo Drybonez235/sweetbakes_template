@@ -209,6 +209,16 @@ Page_Data_Map["halloween-index"] = PageData{
   	Content: make_template_html(read_file("templates/pages/index.html")),
 
 }
+
+Page_Data_Map["valentines-index"] = PageData{
+	Title: "Sweet Bakes Chicago - Always Nut Free and Allergy Friendly",
+	Description: "Sweet Bakes Chicago is a nut-free cottage bakery in Chicago. Order custom cakes and allergy-friendly baked goods with confidence. Safe & delicious!",
+	CustomHead: (social_media_meta_tags), 
+  	CanonicalURL: "https://www.sweetbakeschicago.com",
+  	Content: make_template_html(read_file("templates/pages/valentines-index.html")),
+
+}
+
 Page_Data_Map["christmas-index"] = PageData{
 	Title: "Sweet Bakes Chicago - Always Nut Free and Allergy Friendly",
     Description: "Sweet Bakes Chicago is a nut-free cottage bakery in Chicago. Order custom cakes and allergy-friendly baked goods with confidence. Safe & delicious!", 
@@ -270,167 +280,167 @@ func generate_gallery_page() error{
 	
 	galleryData := []GalleryPhotoData{
 		{
-			Src: "2nd_birthday_cake.avif",
+			Src: "2nd-birthday-cake.avif",
 			Alt: "A two-tiered birthday cake decorated with colorful sprinkles and a '2' candle.",
 		},
 		{
-			Src: "50th_anniversary_cake.avif",
+			Src: "50th-anniversary-cake.avif",
 			Alt: "An elegant multi-tiered cake for a 50th anniversary, possibly with gold accents.",
 		},
 		{
-			Src: "baby_box_cake.avif",
+			Src: "baby-box-cake.avif",
 			Alt: "A novelty cake shaped like a gift box with baby-themed decorations.",
 		},
 		{
-			Src: "baby_prince_cake.avif",
+			Src: "baby-prince-cake.avif",
 			Alt: "A baby prince-themed cake, perhaps with a crown and blue or gold accents.",
 		},
 		{
-			Src: "black_and_white_cake.avif",
+			Src: "black-and-white-cake.avif",
 			Alt: "A sophisticated black and white themed cake, possibly with geometric patterns or floral designs.",
 		},
 		{
-			Src: "buzz_lightyear_cake.avif",
+			Src: "buzz-lightyear-cake.avif",
 			Alt: "A Buzz Lightyear themed cake, featuring the iconic space ranger from Toy Story.",
 		},
 		{
-			Src: "chicago_city_wedding_cake.avif",
+			Src: "chicago-city-wedding-cake.avif",
 			Alt: "A wedding cake decorated with elements inspired by the Chicago city skyline.",
 		},
 		{
-			Src: "chucks_shoe_cake.avif",
+			Src: "chucks-shoe-cake.avif",
 			Alt: "A novelty cake expertly shaped and decorated to resemble a Chuck Taylor sneaker.",
 		},
 		{
-			Src: "cop_donut_cake.avif",
+			Src: "cop-donut-cake.avif",
 			Alt: "A fun cake designed with a police officer theme, possibly featuring donuts.",
 		},
 		{
-			Src: "cute_elephant_baby_shower_cake.avif",
+			Src: "cute-elephant-baby-shower-cake.avif",
 			Alt: "A charming baby shower cake adorned with cute elephant decorations.",
 		},
 		{
-			Src: "dr_seuss_cake.avif",
+			Src: "dr-seuss-cake.avif",
 			Alt: "A whimsical cake inspired by Dr. Seuss, featuring bright colors and playful characters.",
 		},
 		{
-			Src: "dragon_birthday_cake.avif",
+			Src: "dragon-birthday-cake.avif",
 			Alt: "An impressive birthday cake shaped like or decorated with a dragon, possibly in vibrant colors.",
 		},
 		{
-			Src: "gold_40th_birthday_cake.avif",
+			Src: "gold-40th-birthday-cake.avif",
 			Alt: "A celebratory 40th birthday cake, elegantly decorated with gold accents.",
 		},
 		{
-			Src: "harry_potter_sorting_hat_cake.avif",
+			Src: "harry-potter-sorting-hat-cake.avif",
 			Alt: "A Harry Potter themed cake featuring the iconic Sorting Hat, possibly with house colors.",
 		},
 		{
-			Src: "harry_potter_wizard_cake.avif",
+			Src: "harry-potter-wizard-cake.avif",
 			Alt: "A magical Harry Potter wizard themed cake, incorporating elements like wands or spell books.",
 		},
 		{
-			Src: "iowa_hawkeyes_drum_cake.avif",
+			Src: "iowa-hawkeyes-drum-cake.avif",
 			Alt: "A highly detailed cake shaped like a drum, representing the Iowa Hawkeyes sports team.",
 		},
 		{
-			Src: "marching_band_cake.avif",
+			Src: "marching-band-cake.avif",
 			Alt: "A cake celebrating a marching band, possibly featuring musical instruments or a band uniform.",
 		},
 		{
-			Src: "metra_cake.avif",
+			Src: "metra-cake.avif",
 			Alt: "A novelty cake designed to resemble a Metra commuter train, likely for a train enthusiast.",
 		},
 		{
-			Src: "minion_cake.avif",
+			Src: "minion-cake.avif",
 			Alt: "A fun cake featuring a Minion character from Despicable Me, with its distinctive yellow color and goggles.",
 		},
 		{
-			Src: "muppets_monster_cake.avif",
+			Src: "muppets-monster-cake.avif",
 			Alt: "A cake featuring a monster character from The Muppets, likely Cookie Monster or Animal.",
 		},
 		{
-			Src: "oh_dear_cake.avif",
+			Src: "oh-dear-cake.avif",
 			Alt: "A cute cake with a deer theme, possibly for a baby shower or nature lover.",
 		},
 		{
-			Src: "painting_cake.avif",
+			Src: "painting-cake.avif",
 			Alt: "An artistic cake designed to resemble a painting or an artist's palette, with colorful icing.",
 		},
 		{
-			Src: "perfume_cake.avif",
+			Src: "perfume-cake.avif",
 			Alt: "A stylish cake shaped and decorated to look like a perfume bottle, possibly for a fashion enthusiast.",
 		},
 		{
-			Src: "pink_bow_cake.avif",
+			Src: "pink-bow-cake.avif",
 			Alt: "A charming cake adorned with a pink bow, suitable for a feminine celebration.",
 		},
 		{
-			Src: "pop_corn_soda_cake.avif",
+			Src: "pop-corn-soda-cake.avif",
 			Alt: "A fun cake featuring popular movie snacks like popcorn and soda.",
 		},
 		{
-			Src: "pyramid_cake.avif",
+			Src: "pyramid-cake.avif",
 			Alt: "A unique cake shaped like a pyramid, possibly with ancient Egyptian-inspired details.",
 		},
 		{
-			Src: "red_dress_cake.avif",
+			Src: "red-dress-cake.avif",
 			Alt: "An elegant cake designed to resemble a flowing red dress, with intricate detailing.",
 		},
 		{
-			Src: "red_tiered_dragon_cake.avif",
+			Src: "red-tiered-dragon-cake.avif",
 			Alt: "A majestic tiered cake featuring a red dragon, possibly with intricate scales and fiery details.",
 		},
 		{
-			Src: "retirement_cake.avif",
+			Src: "retirement-cake.avif",
 			Alt: "A celebratory retirement cake, possibly decorated with themes of relaxation or hobbies.",
 		},
 		{
-			Src: "retro_cake.avif",
+			Src: "retro-cake.avif",
 			Alt: "A cake with a vibrant retro theme, featuring nostalgic colors and designs from past decades.",
 		},
 		{
-			Src: "rubics_cube_cake.avif",
+			Src: "rubics-cube-cake.avif",
 			Alt: "A clever cake designed to look exactly like a colorful Rubik's Cube.",
 		},
 		{
-			Src: "sad_ice_cream_cake.avif",
+			Src: "sad-ice-cream-cake.avif",
 			Alt: "A whimsical cake featuring a melting ice cream cone with a humorous 'sad' expression.",
 		},
 		{
-			Src: "soccer_cake.avif",
+			Src: "soccer-cake.avif",
 			Alt: "A sporty cake with a soccer theme, possibly shaped like a soccer ball or featuring field markings.",
 		},
 		{
-			Src: "sponge_bob_cake.avif",
+			Src: "sponge-bob-cake.avif",
 			Alt: "A cheerful SpongeBob SquarePants themed cake, featuring the beloved character and elements from Bikini Bottom.",
 		},
 		{
-			Src: "starwars_r2d2_cake.avif",
+			Src: "starwars-r2d2-cake.avif",
 			Alt: "An impressive Star Wars cake designed to replicate the iconic droid R2D2.",
 		},
 		{
-			Src: "steelers_football_cake.avif",
+			Src: "steelers-football-cake.avif",
 			Alt: "A cake celebrating the Pittsburgh Steelers football team, adorned with team colors and logos.",
 		},
 		{
-			Src: "the_best_cake_sara_has_ever_made_says_lydia.avif",
+			Src: "the-best-cake-sara-has-ever-made-says-lydia.avif",
 			Alt: "A beautifully crafted cake, lauded by Lydia as the best Sara has ever made, suggesting intricate details and delicious flavor.",
 		},
 		{
-			Src: "travel_cake.avif",
+			Src: "travel-cake.avif",
 			Alt: "A cake with a travel theme, possibly featuring globes, suitcases, or landmarks.",
 		},
 		{
-			Src: "unicorn_birthday_cake.avif",
+			Src: "unicorn-birthday-cake.avif",
 			Alt: "A magical unicorn-themed birthday cake, often featuring pastel colors, a horn, and flowing mane details.",
 		},
 		{
-			Src: "watermelon_pineapple_cake.avif",
+			Src: "watermelon-pineapple-cake.avif",
 			Alt: "A refreshing cake with a tropical fruit theme, featuring watermelon and pineapple designs.",
 		},
 		{
-			Src: "wedding_rose_tiered_cake.avif",
+			Src: "wedding-rose-tiered-cake.avif",
 			Alt: "A beautiful tiered wedding cake adorned with delicate rose decorations.",
 		},
 	}
